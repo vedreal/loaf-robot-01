@@ -20,4 +20,5 @@ current directory.
 python3 main.py
 ```
 
-Requires Pillow. No network, no assets, deterministic output.
+Uses Pillow when available; without it, copies the committed pre-rendered
+`entry.png` (stdlib only). No network, deterministic output.
